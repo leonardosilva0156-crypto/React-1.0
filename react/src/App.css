@@ -5,3 +5,13 @@
   border-radius: 5px;
   text-align: center;
 }
+
+.valor{
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
